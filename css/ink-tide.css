@@ -1,0 +1,40 @@
+/* STICKSHOT: INK TIDE - Seite ink-tide/ und ink-tide/presskit/ (auf style.css): Giftgruen statt Gelb, Tinten-Violett. */
+.it {
+  --yellow: #b3ff33;
+  --violet: #8c40ff;
+  --bg: #0f0a22;
+  --bg2: #1a1236;
+}
+.it .nav .brand { color: var(--yellow); text-shadow: 2px 2px 0 var(--violet); }
+.it .hero::before { background-image: url(../ink-tide/img/hero.jpg); background-position: center 35%; }
+.it .hero::after { background: linear-gradient(180deg, rgba(11,8,24,.25) 0%, rgba(11,8,24,.45) 55%, var(--bg) 100%); }
+.it .hero .logo { width: min(700px, 92%); }
+.it .hero .tag { background: var(--violet); }
+.it h2 { color: var(--yellow); }
+.it .btn.pink { background: var(--violet); color: #fff; }
+.it .stat b { color: var(--violet); }
+.it .cta { background: var(--violet); }
+.it .cta .btn { background: var(--yellow); }
+.it .card .no { background: var(--yellow); }
+.it .row li::marker { color: var(--yellow); }
+.it .sister { display: grid; grid-template-columns: 1.1fr 1fr; gap: 34px; align-items: center; }
+.it .sister .pic { transform: rotate(1deg); }
+.it .asset .th.clip video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #000; }
+@media (max-width: 960px) {
+  .it .sister { grid-template-columns: 1fr; }
+}
+/* Startseite STICKSHOT: Hinweis auf INK TIDE */
+.inktide-teaser { background: #0f0a22; border-top: 5px solid var(--ink); border-bottom: 5px solid var(--ink); }
+.inktide-teaser h2 { color: #b3ff33; }
+.inktide-teaser .kicker { color: #b88cff; }
+.inktide-teaser .btn { background: #b3ff33; }
+.inktide-teaser .btn.ghost { background: var(--paper); }
+/* 10 Screenshots: zwei volle Reihen */
+.it .gallery { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 960px) { .it .gallery { grid-template-columns: repeat(2, 1fr); } }
+/* Kopier-Knopf rechts oben: Text laeuft nicht darunter */
+.it .copy { padding-right: 130px; }
+@media (max-width: 620px) { .it .copy { padding-right: 20px; padding-top: 56px; } }
+/* Presse-Kit: 10 Screenshots / 5 Clips in Fuenferreihen */
+.it .assets.five { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+@media (max-width: 960px) { .it .assets.five { grid-template-columns: repeat(2, 1fr); } }

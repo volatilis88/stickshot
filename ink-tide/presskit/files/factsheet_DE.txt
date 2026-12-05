@@ -1,0 +1,106 @@
+STICKSHOT: INK TIDE - FAKTENBLATT
+=================================
+
+Spiel           STICKSHOT: INK TIDE
+Entwickler      Millennial Game Dreams
+Publisher       Millennial Game Dreams
+Plattform       Windows-PC (64 Bit), Steam
+Erscheinen      Bald verfügbar (Termin folgt)
+Preis           1,99 US-$ (regionale Preise auf Steam, 1,89 EUR)
+Steam           https://store.steampowered.com/app/5804100/
+Website         https://volatilis88.github.io/stickshot/ink-tide/
+Presse-Kit      https://volatilis88.github.io/stickshot/ink-tide/presskit/
+Genre           Zombie-Koop-Ego-Shooter mit Basenbau, Tower Defense und Roguelite-Läufen (Action, Indie)
+Spieler         1-4 im Koop (online über Steam, LAN) - allein mit vollem Fortschritt, bis zu 3 Koop-Bots
+Modi            MALL SIEGE, NIGHT RUN, LAST STAND (6 Karten), KAMPAGNE "THE INK OUTBREAK" (7 Kapitel), TÄGLICHE HERAUSFORDERUNG
+Inhalt          17 Zombie-Arten, 6 Bosse, 27 Lauf-Vorteile, 5 Schwierigkeitsgrade, 8 Mutatoren, 37 Erfolge
+Steuerung       Tastatur und Maus, volle Controller-Unterstützung
+Sprachen        18 Oberflächensprachen mit Untertiteln (DE, EN, FR, IT, ES, ES-LATAM, PT-BR, PL, RU, UK, TR, ID, TH, VI,
+                ZH-CN, ZH-TW, JA, KO); Sprachausgabe Englisch
+Engine          Godot Engine 4.7
+Einstufung      Steam-Inhaltsbefragung: Deutschland 18, Brasilien 16 (Comic-Gewalt und Gore - Gore lässt sich reduzieren
+                oder abschalten)
+Bezahlmodell    Einmalkauf. INK SAMPLES gibt es nur durchs Spielen - kein Echtgeld-Shop, keine Lootboxen.
+Reihe           Zombie-Koop-Ableger von STICKSHOT: Comic War (https://store.steampowered.com/app/5336280/)
+
+
+IN EINEM SATZ
+-------------
+Ein Neon-Comic-Zombie-Koop-Shooter: die Mall verrammeln, am Tag plündern, die Nacht überleben und eine Basis aus Schrott bauen.
+
+
+KURZBESCHREIBUNG
+----------------
+Ein Neon-Comic-Zombie-Koop-Shooter. Verrammle die STICK MALL, plündere STICK ISLAND am Tag und überlebe die Nacht oder bau
+auf sechs LAST-STAND-Karten eine Basis aus Schrott. 17 Zombie-Arten, 6 Bosse, eine Comic-Kampagne mit 7 Kapiteln - allein
+mit Bots oder im Koop mit bis zu 4 Spielern.
+
+
+ÜBER DAS SPIEL
+--------------
+Die Tinte lebt. Die Stadt nicht. STICKSHOT: INK TIDE ist ein schneller Zombie-Ego-Shooter, gezeichnet wie ein Neon-Comic -
+der Zombie-Koop-Ableger von STICKSHOT: Comic War. Eine schwarze Tinte quillt durch die Straßen und macht jedes
+Strichmännchen, das sie berührt, zu einem Teil der Horde. Spiel mit bis zu drei Freunden oder füll deinen Trupp mit Bots
+auf - verrammeln, bauen, plündern und schießen in vier Spielarten.
+
+- MALL SIEGE: Vernagle die Türen der STICK MALL, plündere zwischen den Wellen die Läden, wirf bei Stromausfall den Generator
+  an und halte den Food Court.
+- NIGHT RUN: Plündere STICK ISLAND am Tag, schließ in der Dämmerung die Türen und überlebe die Nacht. Erreiche das Boot an
+  DOCKS 47 und entkomme.
+- LAST STAND: Bau eine Basis aus Schrott - Mauern, Stacheldraht, Geschütze und Lampen - und halte den Kern. Sechs Karten mit
+  eigener Eigenheit: ein Baumarkt mit Gabelstapler, eine Tankstelle mit Zapfsäulen zum Sprengen, ein Leuchtturm mit
+  steigender Flut, ein Gefängnis mit Rolltoren, ein Krankenhaus, auf dem in Welle 20 der Hubschrauber landet, und ein Fort
+  auf der Insel.
+- KAMPAGNE "THE INK OUTBREAK": Sieben Kapitel in Comic-Panels erzählt, vom Bürohochhaus bis zur Quelle der Tinte, mit drei
+  Kapitel-Bossen. Koop für 1-4 Spieler.
+
+
+MERKMALE
+--------
+- 17 Zombie-Arten und 6 Bosse: Kriecher, die ohne Beine weitermachen, Gepanzerte, denen du Platte für Platte abschießt,
+  Schaufensterpuppen, die sich nur bewegen, wenn keiner hinsieht, Fahrer, die deine Barrikaden rammen, Schildträger,
+  Sanitäter, die die Horde heilen, Brecher, die deine Mauern platt stampfen - jede Art bekommt eine ZOMBIE-AKTE mit ihrer
+  Schwachstelle
+- Tinte, die sich ausbreitet: sie bremst dich und macht die Zombies schneller; Neon-Fackeln und Lampen brennen sie zurück -
+  bedeckt sie die halbe Karte, rollt die TINTENFLUT heran
+- Treffer, die man spürt: Kopftreffer platzen, Gliedmaßen fliegen, Tinte spritzt an die Wände; Ansager für Abschussserien und
+  Musik, die mit der Gefahr wächst; Brecheisen, Kettensäge, Nagelgerät und Molotows, aufgerüstet an der Werkbank
+- Kein Lauf wie der andere: nach jeder Welle 1 von 3 Vorteilen, fünf Schwierigkeitsgrade bis NIGHTMARE, acht Mutatoren,
+  zufällige Ereignisse (Überlebende, Versorgungsabwürfe, Blutmond, Nebel, Gewitter), jede 25. Welle eine MEGA-HORDE mit mehr
+  als 110 Zombies, eine tägliche Herausforderung
+- Zusammen spielen: Koop für 1-4 Spieler mit Wiederbeleben und Markieren, oder bis zu drei Bots, die schießen, wiederbeleben
+  und deine Mauern nachbauen
+- Erspielt, nie gekauft: INK SAMPLES schalten Startwaffen, Vorteile, 9 Looks, 9 Waffen-Tinten und 7 Baustile frei
+- Für alle gemacht: ausgelegt auf 60 FPS mit 40 Zombies gleichzeitig, 18 Sprachen, Untertitel für jede Sprachzeile,
+  Farbenblind-Modi mit Formen und Mustern, einstellbares Gore
+
+
+INHALT DES PRESSE-KITS
+----------------------
+logo/         ink_tide_logo.png (Durchsicht, für dunkle und unruhige Hintergründe),
+              ink_tide_logo_light-bg.png (Durchsicht, ohne weichen Schatten - für helle Hintergründe),
+              ink_tide_icon_256.png
+keyart/       Schlüsselbild ohne Logo (3840 x 2160), Schlüsselbild mit Logo (1920 x 1080), Steam-Kapseln
+screenshots/  10 Screenshots, 1920 x 1080 PNG
+clips/        5 kurze Spielszenen als WebM (1280 x 720, ohne Ton) und GIF (480 px)
+trailer/      Ankündigungs-Trailer, 720p MP4 (54 s)
+Alle Bilder, Clips und der Trailer sind im Spiel aufgenommen oder gerendert. Frei verwendbar für Berichte, Videos und Streams.
+
+
+HINWEIS ZU KI (gleicher Wortlaut wie auf der Steam-Seite)
+---------------------------------------------------------
+Vorab erzeugt: Der Programmcode, die prozedural gebauten 3D-Modelle, Karten und Effekte, Teile der Oberflächen-Grafik, die
+Shop-Grafiken (aus dem Spiel gerendert) sowie die Shop-Texte und Übersetzungen (alle 18 Sprachen der Oberfläche) sind mit
+Hilfe von KI-Werkzeugen (Anthropic Claude) unter Anleitung und Prüfung des Entwicklers entstanden. Die Songs der Spielmusik
+(u. a. "Midnight Velocity" und "Perimeter Breach") hat der Entwickler mit Google Gemini erzeugt und für das Spiel arrangiert.
+Die Stimmen (Ansager, Funk, Kaufhaus-Durchsagen, Bosse) hat der Entwickler mit dem quelloffenen Sprachmodell Kokoro-82M
+(Apache 2.0) lokal auf seinem PC aus vom Entwickler ausgewählten Textzeilen erzeugt und danach bearbeitet. Soundeffekte sind
+bearbeitete Aufnahmen von Kenney (CC0), Mixkit und aus dem Sonniss GDC Game Audio Bundle sowie eigene Synthese-Klänge.
+Während des Spielens wird nichts live von einer KI erzeugt.
+
+
+KONTAKT
+-------
+Presse und Creator: millennialgamedreams@proton.me (Deutsch oder Englisch)
+
+Steam und das Steam-Logo sind Marken der Valve Corporation.

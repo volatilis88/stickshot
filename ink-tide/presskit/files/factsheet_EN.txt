@@ -1,0 +1,101 @@
+STICKSHOT: INK TIDE - FACT SHEET
+================================
+
+Game            STICKSHOT: INK TIDE
+Developer       Millennial Game Dreams
+Publisher       Millennial Game Dreams
+Platform        Windows PC (64-bit), Steam
+Release         Coming soon (date to be announced)
+Price           US$ 1.99 (regional pricing on Steam)
+Steam           https://store.steampowered.com/app/5804100/
+Website         https://volatilis88.github.io/stickshot/ink-tide/
+Press kit       https://volatilis88.github.io/stickshot/ink-tide/presskit/
+Genre           Zombie co-op first-person shooter with base building, tower defense and roguelite runs (action, indie)
+Players         1-4 in co-op (online via Steam, LAN) - solo with full progress, up to 3 co-op bots
+Modes           MALL SIEGE, NIGHT RUN, LAST STAND (6 maps), CAMPAIGN "THE INK OUTBREAK" (7 chapters), DAILY CHALLENGE
+Content         17 zombie types, 6 bosses, 27 run perks, 5 difficulty grades, 8 mutators, 37 achievements
+Input           Keyboard and mouse, full controller support
+Languages       18 interface languages with subtitles (EN, DE, FR, IT, ES, ES-LATAM, PT-BR, PL, RU, UK, TR, ID, TH, VI,
+                ZH-CN, ZH-TW, JA, KO); voice in English
+Engine          Godot Engine 4.7
+Rating          Steam content survey: Germany 18, Brazil 16 (comic violence and gore - gore can be reduced or switched off)
+Monetisation    One-time purchase. INK SAMPLES are earned by playing only - no real-money shop, no loot boxes.
+Series          Zombie co-op spin-off of STICKSHOT: Comic War (https://store.steampowered.com/app/5336280/)
+
+
+ONE-LINER
+---------
+A neon-comic zombie co-op shooter: barricade the mall, loot by day, survive the night and build a base from scrap.
+
+
+SHORT DESCRIPTION
+-----------------
+A neon-comic zombie co-op shooter. Barricade the STICK MALL, loot STICK ISLAND by day and survive the night, or build a base
+from scrap on six LAST STAND maps. 17 zombie types, 6 bosses, a 7-chapter comic campaign - solo with bots or in co-op for up
+to 4 players.
+
+
+ABOUT THE GAME
+--------------
+The ink is alive. The city isn't. STICKSHOT: INK TIDE is a fast first-person zombie shooter drawn like a neon comic book - the
+zombie co-op spin-off of STICKSHOT: Comic War. A black ink spills through the streets and turns every stick figure it touches
+into the horde. Team up with up to three friends or fill your squad with bots, then barricade, build, loot and shoot your way
+through four ways to play.
+
+- MALL SIEGE: board up the doors of the STICK MALL, loot the shops between waves, restart the generator when the power dies
+  and hold the food court.
+- NIGHT RUN: loot STICK ISLAND by day, lock the doors at dusk and survive the night. Reach the boat at DOCKS 47 to escape.
+- LAST STAND: build a base from scrap - walls, barbed wire, turrets and lamps - and hold the core. Six maps, each with its own
+  twist: a hardware store with a forklift, a gas station with pumps you can blow up, a lighthouse with a rising tide, a prison
+  with roll gates, a hospital where a helicopter comes at wave 20, and a fort on the island.
+- CAMPAIGN "THE INK OUTBREAK": seven chapters told in comic panels, from an office tower to the source of the ink, with three
+  chapter bosses. Co-op for 1-4 players.
+
+
+KEY FEATURES
+------------
+- 17 zombie types and 6 bosses: crawlers that keep coming without legs, armored zombies you peel plate by plate, mannequins
+  that only move when nobody is looking, drivers that ram your barricades, riot shields, medics that heal the horde, brutes
+  that stomp your walls flat - every type gets a ZOMBIE FILE with its weak spot
+- Ink that spreads: it slows you down and speeds them up; neon flares and lamps burn it back - let it cover half the map
+  and the INK TIDE rolls in
+- Hits you can feel: headshots pop, limbs fly, ink splatters the walls; an announcer for kill streaks and music that grows
+  with the danger; crowbar, chainsaw, nail gun and molotovs, upgraded at the workbench
+- No two runs alike: pick 1 of 3 perks after every wave, five difficulty grades up to NIGHTMARE, eight mutators, random
+  events (survivors, supply drops, blood moon, fog, thunderstorm), a MEGA HORDE of 110+ zombies every 25th wave, a daily
+  challenge
+- Play together: co-op for 1-4 players with revives and pings, or up to three bots that shoot, revive and rebuild your walls
+- Earned, never bought: INK SAMPLES unlock starting weapons, perks, 9 looks, 9 weapon inks and 7 build styles
+- Made for everyone: built for 60 FPS with 40 zombies on screen, 18 languages, subtitles for every voice line, color-blind
+  modes with shapes and patterns, adjustable gore
+
+
+PRESS KIT CONTENTS
+------------------
+logo/         ink_tide_logo.png (transparent, for dark and busy backgrounds),
+              ink_tide_logo_light-bg.png (transparent, without the soft shadow - for light backgrounds),
+              ink_tide_icon_256.png
+keyart/       key art without logo (3840 x 2160), key art with logo (1920 x 1080), Steam capsules
+screenshots/  10 screenshots, 1920 x 1080 PNG
+clips/        5 short gameplay clips as WebM (1280 x 720, no sound) and GIF (480 px)
+trailer/      announcement trailer, 720p MP4 (54 s)
+All images, clips and the trailer are captured or rendered in the game. Free to use for coverage, videos and streams.
+
+
+AI DISCLOSURE (same statement as on the Steam page)
+---------------------------------------------------
+Pre-generated: the game's code, its procedurally built 3D models, maps and effects, parts of the UI art, the store artwork
+(rendered from the game) and the store texts and translations (all 18 interface languages) were created with the help of AI
+tools (Anthropic Claude) under the developer's direction and review. The soundtrack songs (including "Midnight Velocity" and
+"Perimeter Breach") were generated by the developer with Google Gemini and arranged for the game. The voices (announcer, radio
+calls, mall announcements, bosses) were generated by the developer with the open-source text-to-speech model Kokoro-82M
+(Apache 2.0), run locally on the developer's PC from scripted lines selected by the developer, and then edited. Sound effects
+are edited recordings from Kenney (CC0), Mixkit and the Sonniss GDC Game Audio Bundle, plus synthesized sounds. No AI content
+is generated live while playing.
+
+
+CONTACT
+-------
+Press and creators: millennialgamedreams@proton.me (English or German)
+
+Steam and the Steam logo are trademarks of Valve Corporation.
