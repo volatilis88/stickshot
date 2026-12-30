@@ -12,14 +12,14 @@ Website         https://volatilis88.github.io/stickshot/ink-tide/
 Presse-Kit      https://volatilis88.github.io/stickshot/ink-tide/presskit/
 Genre           Zombie-Koop-Ego-Shooter mit Basenbau, Tower Defense und Roguelite-Läufen (Action, Indie)
 Spieler         1-4 im Koop (online über Steam, LAN) - allein mit vollem Fortschritt, bis zu 3 Koop-Bots
-Modi            MALL SIEGE, NIGHT RUN, LAST STAND (6 Karten), KAMPAGNE "THE INK OUTBREAK" (7 Kapitel), TÄGLICHE HERAUSFORDERUNG
+Modi            MALL SIEGE, NIGHT RUN (2 Karten), LAST STAND (6 Karten), KAMPAGNE "THE INK OUTBREAK" (7 Kapitel), TÄGLICHE HERAUSFORDERUNG
 Inhalt          17 Zombie-Arten, 6 Bosse, 27 Lauf-Vorteile, 5 Schwierigkeitsgrade, 8 Mutatoren, 37 Erfolge
-Steuerung       Tastatur und Maus, volle Controller-Unterstützung
+Steuerung       Tastatur und Maus
 Sprachen        18 Oberflächensprachen mit Untertiteln (DE, EN, FR, IT, ES, ES-LATAM, PT-BR, PL, RU, UK, TR, ID, TH, VI,
                 ZH-CN, ZH-TW, JA, KO); Sprachausgabe Englisch
 Engine          Godot Engine 4.7
-Einstufung      Steam-Inhaltsbefragung: Deutschland 18, Brasilien 16 (Comic-Gewalt und Gore - Gore lässt sich reduzieren
-                oder abschalten)
+Einstufung      Steam-Inhaltsbefragung: Deutschland 18, Brasilien 16 (drastische Comic-Gewalt mit Blut und Gore gegen Zombies -
+                Blut und Gore lassen sich reduzieren oder abschalten)
 Bezahlmodell    Einmalkauf. INK SAMPLES gibt es nur durchs Spielen - kein Echtgeld-Shop, keine Lootboxen.
 Reihe           Zombie-Koop-Ableger von STICKSHOT: Comic War (https://store.steampowered.com/app/5336280/)
 
@@ -45,8 +45,8 @@ auf - verrammeln, bauen, plündern und schießen in vier Spielarten.
 
 - MALL SIEGE: Vernagle die Türen der STICK MALL, plündere zwischen den Wellen die Läden, wirf bei Stromausfall den Generator
   an und halte den Food Court.
-- NIGHT RUN: Plündere STICK ISLAND am Tag, schließ in der Dämmerung die Türen und überlebe die Nacht. Erreiche das Boot an
-  DOCKS 47 und entkomme.
+- NIGHT RUN: Plündere am Tag, schließ in der Dämmerung die Türen und überlebe die Nacht. Zwei Karten: Entkomme von STICK ISLAND
+  mit dem Boot an DOCKS 47 oder finde am STICK HARBOR die vier fehlenden Teile der Fähre und leg im Morgengrauen ab.
 - LAST STAND: Bau eine Basis aus Schrott - Mauern, Stacheldraht, Geschütze und Lampen - und halte den Kern. Sechs Karten mit
   eigener Eigenheit: ein Baumarkt mit Gabelstapler, eine Tankstelle mit Zapfsäulen zum Sprengen, ein Leuchtturm mit
   steigender Flut, ein Gefängnis mit Rolltoren, ein Krankenhaus, auf dem in Welle 20 der Hubschrauber landet, und ein Fort
@@ -63,11 +63,12 @@ MERKMALE
   Schwachstelle
 - Tinte, die sich ausbreitet: sie bremst dich und macht die Zombies schneller; Neon-Fackeln und Lampen brennen sie zurück -
   bedeckt sie die halbe Karte, rollt die TINTENFLUT heran
-- Treffer, die man spürt: Kopftreffer platzen, Gliedmaßen fliegen, Tinte spritzt an die Wände; Ansager für Abschussserien und
+- Treffer, die man spürt: Kopftreffer platzen, Gliedmaßen fliegen, Blut und Tinte spritzen an die Wände; Ansager für Abschussserien und
   Musik, die mit der Gefahr wächst; Brecheisen, Kettensäge, Nagelgerät und Molotows, aufgerüstet an der Werkbank
 - Kein Lauf wie der andere: nach jeder Welle 1 von 3 Vorteilen, fünf Schwierigkeitsgrade bis NIGHTMARE, acht Mutatoren,
   zufällige Ereignisse (Überlebende, Versorgungsabwürfe, Blutmond, Nebel, Gewitter), jede 25. Welle eine MEGA-HORDE mit mehr
   als 110 Zombies, eine tägliche Herausforderung
+- THE RANGE: ein Übungsplatz zum Ausprobieren von Waffen, Fallen und Finishern
 - Zusammen spielen: Koop für 1-4 Spieler mit Wiederbeleben und Markieren, oder bis zu drei Bots, die schießen, wiederbeleben
   und deine Mauern nachbauen
 - Erspielt, nie gekauft: INK SAMPLES schalten Startwaffen, Vorteile, 9 Looks, 9 Waffen-Tinten und 7 Baustile frei
@@ -81,9 +82,9 @@ logo/         ink_tide_logo.png (Durchsicht, für dunkle und unruhige Hintergrü
               ink_tide_logo_light-bg.png (Durchsicht, ohne weichen Schatten - für helle Hintergründe),
               ink_tide_icon_256.png
 keyart/       Schlüsselbild ohne Logo (3840 x 2160), Schlüsselbild mit Logo (1920 x 1080), Steam-Kapseln
-screenshots/  10 Screenshots, 1920 x 1080 PNG
+screenshots/  14 Screenshots, 1920 x 1080 PNG
 clips/        5 kurze Spielszenen als WebM (1280 x 720, ohne Ton) und GIF (480 px)
-trailer/      Ankündigungs-Trailer, 720p MP4 (54 s)
+trailer/      Gameplay-Trailer, 720p MP4 (54 s)
 Alle Bilder, Clips und der Trailer sind im Spiel aufgenommen oder gerendert. Frei verwendbar für Berichte, Videos und Streams.
 
 

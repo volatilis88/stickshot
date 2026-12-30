@@ -12,13 +12,14 @@ Website         https://volatilis88.github.io/stickshot/ink-tide/
 Press kit       https://volatilis88.github.io/stickshot/ink-tide/presskit/
 Genre           Zombie co-op first-person shooter with base building, tower defense and roguelite runs (action, indie)
 Players         1-4 in co-op (online via Steam, LAN) - solo with full progress, up to 3 co-op bots
-Modes           MALL SIEGE, NIGHT RUN, LAST STAND (6 maps), CAMPAIGN "THE INK OUTBREAK" (7 chapters), DAILY CHALLENGE
+Modes           MALL SIEGE, NIGHT RUN (2 maps), LAST STAND (6 maps), CAMPAIGN "THE INK OUTBREAK" (7 chapters), DAILY CHALLENGE
 Content         17 zombie types, 6 bosses, 27 run perks, 5 difficulty grades, 8 mutators, 37 achievements
-Input           Keyboard and mouse, full controller support
+Input           Keyboard and mouse
 Languages       18 interface languages with subtitles (EN, DE, FR, IT, ES, ES-LATAM, PT-BR, PL, RU, UK, TR, ID, TH, VI,
                 ZH-CN, ZH-TW, JA, KO); voice in English
 Engine          Godot Engine 4.7
-Rating          Steam content survey: Germany 18, Brazil 16 (comic violence and gore - gore can be reduced or switched off)
+Rating          Steam content survey: Germany 18, Brazil 16 (graphic comic violence with blood and gore against zombies -
+                blood and gore can be reduced or switched off)
 Monetisation    One-time purchase. INK SAMPLES are earned by playing only - no real-money shop, no loot boxes.
 Series          Zombie co-op spin-off of STICKSHOT: Comic War (https://store.steampowered.com/app/5336280/)
 
@@ -44,7 +45,8 @@ through four ways to play.
 
 - MALL SIEGE: board up the doors of the STICK MALL, loot the shops between waves, restart the generator when the power dies
   and hold the food court.
-- NIGHT RUN: loot STICK ISLAND by day, lock the doors at dusk and survive the night. Reach the boat at DOCKS 47 to escape.
+- NIGHT RUN: loot by day, lock the doors at dusk and survive the night. Two maps: escape STICK ISLAND by boat from DOCKS 47,
+  or find the four missing parts of the ferry at STICK HARBOR and cast off at dawn.
 - LAST STAND: build a base from scrap - walls, barbed wire, turrets and lamps - and hold the core. Six maps, each with its own
   twist: a hardware store with a forklift, a gas station with pumps you can blow up, a lighthouse with a rising tide, a prison
   with roll gates, a hospital where a helicopter comes at wave 20, and a fort on the island.
@@ -59,11 +61,12 @@ KEY FEATURES
   that stomp your walls flat - every type gets a ZOMBIE FILE with its weak spot
 - Ink that spreads: it slows you down and speeds them up; neon flares and lamps burn it back - let it cover half the map
   and the INK TIDE rolls in
-- Hits you can feel: headshots pop, limbs fly, ink splatters the walls; an announcer for kill streaks and music that grows
+- Hits you can feel: headshots pop, limbs fly, blood and ink splatter the walls; an announcer for kill streaks and music that grows
   with the danger; crowbar, chainsaw, nail gun and molotovs, upgraded at the workbench
 - No two runs alike: pick 1 of 3 perks after every wave, five difficulty grades up to NIGHTMARE, eight mutators, random
   events (survivors, supply drops, blood moon, fog, thunderstorm), a MEGA HORDE of 110+ zombies every 25th wave, a daily
   challenge
+- THE RANGE: a practice range to try out weapons, traps and finishers
 - Play together: co-op for 1-4 players with revives and pings, or up to three bots that shoot, revive and rebuild your walls
 - Earned, never bought: INK SAMPLES unlock starting weapons, perks, 9 looks, 9 weapon inks and 7 build styles
 - Made for everyone: built for 60 FPS with 40 zombies on screen, 18 languages, subtitles for every voice line, color-blind
@@ -76,9 +79,9 @@ logo/         ink_tide_logo.png (transparent, for dark and busy backgrounds),
               ink_tide_logo_light-bg.png (transparent, without the soft shadow - for light backgrounds),
               ink_tide_icon_256.png
 keyart/       key art without logo (3840 x 2160), key art with logo (1920 x 1080), Steam capsules
-screenshots/  10 screenshots, 1920 x 1080 PNG
+screenshots/  14 screenshots, 1920 x 1080 PNG
 clips/        5 short gameplay clips as WebM (1280 x 720, no sound) and GIF (480 px)
-trailer/      announcement trailer, 720p MP4 (54 s)
+trailer/      gameplay trailer, 720p MP4 (54 s)
 All images, clips and the trailer are captured or rendered in the game. Free to use for coverage, videos and streams.
 
 

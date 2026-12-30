@@ -29,12 +29,14 @@
 .inktide-teaser .kicker { color: #b88cff; }
 .inktide-teaser .btn { background: #b3ff33; }
 .inktide-teaser .btn.ghost { background: var(--paper); }
-/* 10 Screenshots: zwei volle Reihen */
-.it .gallery { grid-template-columns: repeat(5, 1fr); }
-@media (max-width: 960px) { .it .gallery { grid-template-columns: repeat(2, 1fr); } }
+/* 14 Screenshots: zwei grosse (2x2) + zwoelf kleine = vier volle Fuenferreihen */
+.it .gallery { grid-template-columns: repeat(5, 1fr); grid-auto-flow: dense; }
+.it .shot.big { grid-column: span 2; grid-row: span 2; }
+.it .shot.big img { height: 100%; }
+@media (max-width: 960px) { .it .gallery { grid-template-columns: repeat(2, 1fr); } .it .shot.big { grid-column: auto; grid-row: auto; } }
 /* Kopier-Knopf rechts oben: Text laeuft nicht darunter */
 .it .copy { padding-right: 130px; }
 @media (max-width: 620px) { .it .copy { padding-right: 20px; padding-top: 56px; } }
-/* Presse-Kit: 10 Screenshots / 5 Clips in Fuenferreihen */
+/* Presse-Kit: 14 Screenshots / 5 Clips in Fuenferreihen */
 .it .assets.five { grid-template-columns: repeat(5, 1fr); gap: 16px; }
 @media (max-width: 960px) { .it .assets.five { grid-template-columns: repeat(2, 1fr); } }
