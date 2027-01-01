@@ -82,7 +82,7 @@ logo/         ink_tide_logo.png (transparent, for dark and busy backgrounds),
               ink_tide_logo_light-bg.png (transparent, without the soft shadow - for light backgrounds),
               ink_tide_icon_256.png
 keyart/       key art without logo (3840 x 2160), key art with logo (1920 x 1080), Steam capsules
-screenshots/  14 screenshots, 1920 x 1080 PNG
+screenshots/  19 screenshots, 1920 x 1080 PNG
 clips/        5 short gameplay clips as WebM (1280 x 720, no sound) and GIF (480 px)
 trailer/      gameplay trailer, 720p MP4 (54 s)
 All images, clips and the trailer are captured or rendered in the game. Free to use for coverage, videos and streams.

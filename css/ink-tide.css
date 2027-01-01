@@ -29,7 +29,7 @@
 .inktide-teaser .kicker { color: #b88cff; }
 .inktide-teaser .btn { background: #b3ff33; }
 .inktide-teaser .btn.ghost { background: var(--paper); }
-/* 14 Screenshots: zwei grosse (2x2) + zwoelf kleine = vier volle Fuenferreihen */
+/* 19 Screenshots: zwei grosse (2x2) + siebzehn kleine = fuenf volle Fuenferreihen */
 .it .gallery { grid-template-columns: repeat(5, 1fr); grid-auto-flow: dense; }
 .it .shot.big { grid-column: span 2; grid-row: span 2; }
 .it .shot.big img { height: 100%; }
@@ -37,6 +37,15 @@
 /* Kopier-Knopf rechts oben: Text laeuft nicht darunter */
 .it .copy { padding-right: 130px; }
 @media (max-width: 620px) { .it .copy { padding-right: 20px; padding-top: 56px; } }
-/* Presse-Kit: 14 Screenshots / 5 Clips in Fuenferreihen */
+/* Presse-Kit: 19 Screenshots / 5 Clips in Fuenferreihen */
 .it .assets.five { grid-template-columns: repeat(5, 1fr); gap: 16px; }
 @media (max-width: 960px) { .it .assets.five { grid-template-columns: repeat(2, 1fr); } }
+
+/* Vier neue Zombies unter dem Horde-Text */
+.it .newz { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 44px; }
+.it .newz figure { margin: 0; }
+.it .newz .shot { width: 100%; }
+.it .newz figcaption { padding: 12px 2px 0; font-size: 15px; line-height: 1.4; }
+.it .newz figcaption b { display: block; font: 20px var(--display); letter-spacing: .03em; text-transform: uppercase; color: var(--yellow); }
+.it .newz figcaption span { color: var(--muted); }
+@media (max-width: 960px) { .it .newz { grid-template-columns: repeat(2, 1fr); } }
