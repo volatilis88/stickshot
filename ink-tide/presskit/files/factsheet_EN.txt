@@ -13,7 +13,7 @@ Press kit       https://volatilis88.github.io/stickshot/ink-tide/presskit/
 Genre           Zombie co-op first-person shooter with base building, tower defense and roguelite runs (action, indie)
 Players         1-4 in co-op (online via Steam, LAN) - solo with full progress, up to 3 co-op bots
 Modes           MALL SIEGE, NIGHT RUN (2 maps), LAST STAND (6 maps), CAMPAIGN "THE INK OUTBREAK" (7 chapters), DAILY CHALLENGE
-Content         17 zombie types, 6 bosses, 27 run perks, 5 difficulty grades, 8 mutators, 37 achievements
+Content         27 zombie types, 7 bosses, 27 run perks, 5 difficulty grades, 8 mutators, 40 achievements
 Input           Keyboard and mouse
 Languages       18 interface languages with subtitles (EN, DE, FR, IT, ES, ES-LATAM, PT-BR, PL, RU, UK, TR, ID, TH, VI,
                 ZH-CN, ZH-TW, JA, KO); voice in English
@@ -32,7 +32,7 @@ A neon-comic zombie co-op shooter: barricade the mall, loot by day, survive the 
 SHORT DESCRIPTION
 -----------------
 A neon-comic zombie co-op shooter. Barricade the STICK MALL, loot STICK ISLAND by day and survive the night, or build a base
-from scrap on six LAST STAND maps. 17 zombie types, 6 bosses, a 7-chapter comic campaign - solo with bots or in co-op for up
+from scrap on six LAST STAND maps. 27 zombie types, 7 bosses, a 7-chapter comic campaign - solo with bots or in co-op for up
 to 4 players.
 
 
@@ -56,9 +56,12 @@ through four ways to play.
 
 KEY FEATURES
 ------------
-- 17 zombie types and 6 bosses: crawlers that keep coming without legs, armored zombies you peel plate by plate, mannequins
+- 27 zombie types and 7 bosses: crawlers that keep coming without legs, armored zombies you peel plate by plate, mannequins
   that only move when nobody is looking, drivers that ram your barricades, riot shields, medics that heal the horde, brutes
   that stomp your walls flat - every type gets a ZOMBIE FILE with its weak spot
+- Ten of them are a show of their own: the SPIDER on walls and ceilings, the CROW KING that bursts into a flock of ink
+  crows, THE ARTIST whose painted bombs turn real, the PUPPETEER with the dead on ink strings, THE PILE, a tower of eight
+  walkers - and THE COLOSSUS, a twelve-meter boss behind the fence that throws cars and reaches into your base
 - Ink that spreads: it slows you down and speeds them up; neon flares and lamps burn it back - let it cover half the map
   and the INK TIDE rolls in
 - Hits you can feel: headshots pop, limbs fly, blood and ink splatter the walls; an announcer for kill streaks and music that grows

@@ -13,7 +13,7 @@ Presse-Kit      https://volatilis88.github.io/stickshot/ink-tide/presskit/
 Genre           Zombie-Koop-Ego-Shooter mit Basenbau, Tower Defense und Roguelite-Läufen (Action, Indie)
 Spieler         1-4 im Koop (online über Steam, LAN) - allein mit vollem Fortschritt, bis zu 3 Koop-Bots
 Modi            MALL SIEGE, NIGHT RUN (2 Karten), LAST STAND (6 Karten), KAMPAGNE "THE INK OUTBREAK" (7 Kapitel), TÄGLICHE HERAUSFORDERUNG
-Inhalt          17 Zombie-Arten, 6 Bosse, 27 Lauf-Vorteile, 5 Schwierigkeitsgrade, 8 Mutatoren, 37 Erfolge
+Inhalt          27 Zombie-Arten, 7 Bosse, 27 Lauf-Vorteile, 5 Schwierigkeitsgrade, 8 Mutatoren, 40 Erfolge
 Steuerung       Tastatur und Maus
 Sprachen        18 Oberflächensprachen mit Untertiteln (DE, EN, FR, IT, ES, ES-LATAM, PT-BR, PL, RU, UK, TR, ID, TH, VI,
                 ZH-CN, ZH-TW, JA, KO); Sprachausgabe Englisch
@@ -32,7 +32,7 @@ Ein Neon-Comic-Zombie-Koop-Shooter: die Mall verrammeln, am Tag plündern, die N
 KURZBESCHREIBUNG
 ----------------
 Ein Neon-Comic-Zombie-Koop-Shooter. Verrammle die STICK MALL, plündere STICK ISLAND am Tag und überlebe die Nacht oder bau
-auf sechs LAST-STAND-Karten eine Basis aus Schrott. 17 Zombie-Arten, 6 Bosse, eine Comic-Kampagne mit 7 Kapiteln - allein
+auf sechs LAST-STAND-Karten eine Basis aus Schrott. 27 Zombie-Arten, 7 Bosse, eine Comic-Kampagne mit 7 Kapiteln - allein
 mit Bots oder im Koop mit bis zu 4 Spielern.
 
 
@@ -57,10 +57,13 @@ auf - verrammeln, bauen, plündern und schießen in vier Spielarten.
 
 MERKMALE
 --------
-- 17 Zombie-Arten und 6 Bosse: Kriecher, die ohne Beine weitermachen, Gepanzerte, denen du Platte für Platte abschießt,
+- 27 Zombie-Arten und 7 Bosse: Kriecher, die ohne Beine weitermachen, Gepanzerte, denen du Platte für Platte abschießt,
   Schaufensterpuppen, die sich nur bewegen, wenn keiner hinsieht, Fahrer, die deine Barrikaden rammen, Schildträger,
   Sanitäter, die die Horde heilen, Brecher, die deine Mauern platt stampfen - jede Art bekommt eine ZOMBIE-AKTE mit ihrer
   Schwachstelle
+- Zehn davon sind eine Schau für sich: die SPINNE an Wänden und Decken, der KRÄHENKÖNIG, der in einen Schwarm Tintenkrähen
+  zerplatzt, DER KÜNSTLER, dessen gemalte Bomben echt werden, der PUPPENSPIELER mit den Toten an Tintenfäden, DER HAUFEN, ein
+  Turm aus acht Schlurfern - und DER KOLOSS, ein zwölf Meter hoher Boss hinter dem Zaun, der Autos wirft und in die Basis greift
 - Tinte, die sich ausbreitet: sie bremst dich und macht die Zombies schneller; Neon-Fackeln und Lampen brennen sie zurück -
   bedeckt sie die halbe Karte, rollt die TINTENFLUT heran
 - Treffer, die man spürt: Kopftreffer platzen, Gliedmaßen fliegen, Blut und Tinte spritzen an die Wände; Ansager für Abschussserien und
